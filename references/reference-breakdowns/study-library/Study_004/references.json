@@ -1,0 +1,100 @@
+{
+  "references": [
+    {
+      "id": 29,
+      "file": "SnapInsta.to_AQOqIw0npInO_PQcIgrJxG43_CaryPAAyjWL4PgUSclfmdvDV8yC25z3SOca2CdTOtxP2LOxVoE2MCR4Y3zMji9hHZHFklwhxWcU_Q8.mp4",
+      "sha256": "f2adb937e44bea1ca2aeacdedcce6d077abe19f3a686cb302d81ddac9021d52c",
+      "duration": 23.875,
+      "fps": 24.0,
+      "width": 1276,
+      "height": 718,
+      "title": "Mask Slide portrait transformation"
+    },
+    {
+      "id": 30,
+      "file": "SnapInsta.to_AQP2x7-qdA_a6jfnmvE2v32fNh-U-4uw2voWa7xiOd9U_2KQOCWEHqbnaTMg5Ajaf6burhUQOc-5u6Es-QZqvvNJ8HvZZ98P5wu3HwQbsw.mp4",
+      "sha256": "242474ce5ec4e2a72a8f9aa50005b58e9a44c8c10e33ccd0a4b5301d1cf3196b",
+      "duration": 17.16,
+      "fps": 25.0,
+      "width": 1280,
+      "height": 670,
+      "title": "Can AI Replace Creativity"
+    },
+    {
+      "id": 31,
+      "file": "SnapInsta.to_AQP8xSo4rA_P3Ios98IYxYVxNXSZ61OdDB9eJdzzxWruo0v40HcHy4L8vZUytVsji-x5QU-SL2I1TopYNfPoUIDggB5ACPYK4jjO8_Y.mp4",
+      "sha256": "f3d7f3842798b3faa043416861fb8cfd8f61f3ea8efa7be800d47bf41b065e40",
+      "duration": 49.233333333333334,
+      "fps": 30.0,
+      "width": 960,
+      "height": 720,
+      "title": "AI-assisted creative workflow"
+    },
+    {
+      "id": 32,
+      "file": "SnapInsta.to_AQPAfHFNRZ-rPtwrQ15Z1H912oJEX1PSOqc-WcZ1H0-aDwyzJ0Xts2TVHW4ZARNXQ6UpzmawfgyczbAZIbk94J38t2qwaRWEAbfIWBs (1).mp4",
+      "sha256": "050b0c33c496f5c411a82a4d6932fc431d7177199a012ada632e1da272830ec6",
+      "duration": 17.8,
+      "fps": 30.0,
+      "width": 1276,
+      "height": 718,
+      "title": "Experimental mixed media"
+    },
+    {
+      "id": 33,
+      "file": "SnapInsta.to_AQPSDyz-r3ev9eHXlwHsVv_tyLTVha98oreEfiyDH8ttDRcui3NKhWiYxkVk7yZFsbPFHpoMMssXavC_Bi8X3PpwCcGNORRNx4LVeTs.mp4",
+      "sha256": "18a2f7059a6401e042a48d116d9e12f3842b5b8b3b6037b18cc356b8b43740ec",
+      "duration": 16.9,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "title": "Premium podcast introduction"
+    },
+    {
+      "id": 34,
+      "file": "SnapInsta.to_AQPlshl1V9k2kceS1O7GWcLjGIsh9hB_5b9QG8bjE8W0z1v2FRqcr0d7fAB3znQweiLVdk40RvJluHolkUCRe9g4cH4rtA4FLASQCiI.mp4",
+      "sha256": "f53a423afcfc47482375cdd2e061b83532a544e79ce583d07b448c10119dde8d",
+      "duration": 10.1,
+      "fps": 30.0,
+      "width": 1268,
+      "height": 718,
+      "title": "Cinematic ChatGPT concept"
+    },
+    {
+      "id": 35,
+      "file": "SnapInsta.to_AQPpBL_ywfmb41ZuC3feRpHCV6E_Nhbwal8Nn7lJ90VyN8gt0foUE9AabR5tjQacVkLNCOD8mcQZ-q2OAE2BD09JF_WgWywEMk_19LQ.mp4",
+      "sha256": "80b5e58e0759cfdcf723015f8790a9a78c8db672539cae36c40f82b300d1c768",
+      "duration": 15.0,
+      "fps": 30.0,
+      "width": 1280,
+      "height": 720,
+      "title": "Motion Reel 26"
+    }
+  ],
+  "duplicates": [
+    [
+      "SnapInsta.to_AQOu-nQDKFJJyPfMLFnAgYPrU7yns_R-djU6-emc8RP7VeXdtntWXoxl4BZGLHozyIfIDaJJfE4kwa8HWb0rBxrY4aREXoh2prp-bkg(1).mp4",
+      [
+        "SnapInsta.to_AQOu-nQDKFJJyPfMLFnAgYPrU7yns_R-djU6-emc8RP7VeXdtntWXoxl4BZGLHozyIfIDaJJfE4kwa8HWb0rBxrY4aREXoh2prp-bkg.mp4"
+      ]
+    ],
+    [
+      "SnapInsta.to_AQPAfHFNRZ-rPtwrQ15Z1H912oJEX1PSOqc-WcZ1H0-aDwyzJ0Xts2TVHW4ZARNXQ6UpzmawfgyczbAZIbk94J38t2qwaRWEAbfIWBs.mp4",
+      [
+        "SnapInsta.to_AQPAfHFNRZ-rPtwrQ15Z1H912oJEX1PSOqc-WcZ1H0-aDwyzJ0Xts2TVHW4ZARNXQ6UpzmawfgyczbAZIbk94J38t2qwaRWEAbfIWBs (1).mp4"
+      ]
+    ],
+    [
+      "SnapInsta.to_AQPU5KHZefjDmFCGh-Xh_-O6FSqYETaMfAM8v0q3J6mmTc-539yoyKT7y8Fh8nn_WEvK5CiVhI23NQBbk5qGb8axNWv1UQ_blfb_oS0(1).mp4",
+      [
+        "SnapInsta.to_AQPU5KHZefjDmFCGh-Xh_-O6FSqYETaMfAM8v0q3J6mmTc-539yoyKT7y8Fh8nn_WEvK5CiVhI23NQBbk5qGb8axNWv1UQ_blfb_oS0.mp4"
+      ]
+    ],
+    [
+      "SnapInsta.to_AQPZze-BwUpd-EGd9fudiWAJPoKz-RrpPbpvKgowTnQQdCZgu3aoRmXXaOMxAPs-rVe23auyNfTjjreI57k6KyLPw4FrJoDGInrvCC0(1).mp4",
+      [
+        "SnapInsta.to_AQPZze-BwUpd-EGd9fudiWAJPoKz-RrpPbpvKgowTnQQdCZgu3aoRmXXaOMxAPs-rVe23auyNfTjjreI57k6KyLPw4FrJoDGInrvCC0.mp4"
+      ]
+    ]
+  ]
+}

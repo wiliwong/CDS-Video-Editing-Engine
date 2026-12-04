@@ -1,0 +1,77 @@
+[
+  {
+    "id": "CDS-REF-036",
+    "mean_db": -16.4,
+    "peak_db": -1.1
+  },
+  {
+    "id": "CDS-REF-037",
+    "mean_db": -14.3,
+    "peak_db": -0.9
+  },
+  {
+    "id": "CDS-REF-038",
+    "mean_db": -15.0,
+    "peak_db": -4.6
+  },
+  {
+    "id": "CDS-REF-039",
+    "mean_db": -16.8,
+    "peak_db": -1.7
+  },
+  {
+    "id": "CDS-REF-040",
+    "mean_db": -16.9,
+    "peak_db": -0.0
+  },
+  {
+    "id": "CDS-REF-041",
+    "mean_db": -14.1,
+    "peak_db": -3.0
+  },
+  {
+    "id": "CDS-REF-042",
+    "mean_db": -12.8,
+    "peak_db": 0.0
+  },
+  {
+    "id": "CDS-REF-043",
+    "mean_db": -17.5,
+    "peak_db": 0.0
+  },
+  {
+    "id": "CDS-REF-044",
+    "mean_db": -16.2,
+    "peak_db": -0.7
+  },
+  {
+    "id": "CDS-REF-045",
+    "mean_db": -15.6,
+    "peak_db": -0.2
+  },
+  {
+    "id": "CDS-REF-046",
+    "mean_db": -15.9,
+    "peak_db": -1.4
+  },
+  {
+    "id": "CDS-REF-047",
+    "mean_db": -15.8,
+    "peak_db": -1.1
+  },
+  {
+    "id": "CDS-REF-048",
+    "mean_db": -16.8,
+    "peak_db": 0.0
+  },
+  {
+    "id": "CDS-REF-049",
+    "mean_db": -18.1,
+    "peak_db": -1.1
+  },
+  {
+    "id": "CDS-REF-050",
+    "mean_db": -18.0,
+    "peak_db": 0.0
+  }
+]

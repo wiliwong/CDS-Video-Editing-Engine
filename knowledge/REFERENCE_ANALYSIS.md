@@ -5,3 +5,4 @@ Record the source and approval status, then inspect the actual reference before 
 - [Approved helmet ink cut](../references/approved-edits/CDS_Helmet_Swap_Ink_Cut.md)
 - [Breakdown format](../references/reference-breakdowns/README.md)
 - [Rejected edits](../references/rejected-edits/README.md)
+- [CDS reference studies 001–005](../references/reference-breakdowns/study-library/README.md)

@@ -1,0 +1,660 @@
+[
+  {
+    "candidate_id": "CDS-REF-011-T01",
+    "name": "Historical technology montage",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T02",
+    "name": "Accumulating envelope sprites",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T03",
+    "name": "Stacked phone notifications",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T04",
+    "name": "Document highlight sweep",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T05",
+    "name": "CRT scanlines",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T06",
+    "name": "Iridescent UI halo",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T07",
+    "name": "Luminous logo reconstruction",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T08",
+    "name": "Virtual museum exhibition",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T09",
+    "name": "Icon color interpolation",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T10",
+    "name": "Minimal early-access end card",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T01",
+    "name": "Perspective background lettering",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T02",
+    "name": "Subject-masked oversized headline",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T03",
+    "name": "Stacked repeated words",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T04",
+    "name": "Curved conversational caption",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T05",
+    "name": "Radial presenter text",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T06",
+    "name": "Script and sans pairing",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T07",
+    "name": "Horizontal text motion blur",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T08",
+    "name": "Architectural text integration",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T09",
+    "name": "Headline extrusion",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T10",
+    "name": "Floating media cards",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T11",
+    "name": "Silhouette cutaway",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T12",
+    "name": "Directional blur",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T13",
+    "name": "Flash transition",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T14",
+    "name": "Layered product cards",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T01",
+    "name": "Blob tracking",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T02",
+    "name": "Datamoshing",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T03",
+    "name": "1-bit dithering",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T04",
+    "name": "Fukibokashi gradient",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T05",
+    "name": "ASCII art",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T06",
+    "name": "Y2K chrome lettering",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T07",
+    "name": "CRT emulation",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T08",
+    "name": "Xerox art",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T09",
+    "name": "Hand-drawn rotoscoping",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T01",
+    "name": "Animated alignment guides",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T02",
+    "name": "Individual glyph positioning",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T03",
+    "name": "Silhouette identity layout",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T04",
+    "name": "Illustrated eye blink",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T05",
+    "name": "Procedural iris texture",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T06",
+    "name": "Pupil shape morph",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T07",
+    "name": "Rotating role labels",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T08",
+    "name": "Proofreading underline",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T09",
+    "name": "Cursor interaction",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T10",
+    "name": "Microtype signature",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T01",
+    "name": "Multistyle glyph morph",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T02",
+    "name": "Neon edge glow",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T03",
+    "name": "Cursor button activation",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T04",
+    "name": "Prompt typing",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T05",
+    "name": "Loading status sequence",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T06",
+    "name": "Social video preview card",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T07",
+    "name": "Animated performance bars",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T08",
+    "name": "Metric highlight",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T01",
+    "name": "Selective red isolation",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T02",
+    "name": "Perspective tracked headline",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T03",
+    "name": "Architectural surface text",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T04",
+    "name": "Neon script sign",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T05",
+    "name": "Condensed and handwritten pairing",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T06",
+    "name": "Camera-linked text",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T07",
+    "name": "Atmospheric grain",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T08",
+    "name": "High contrast monochrome",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T09",
+    "name": "Foreground text occlusion",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T10",
+    "name": "Environmental bloom",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-017-T01",
+    "name": "Multitrack event scheduling",
+    "reference": "CDS-REF-017",
+    "status": "candidate_not_implemented",
+    "evidence": "visible timeline; proposed workflow"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T01",
+    "name": "Diagonal typography wallpaper",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T02",
+    "name": "Subject surrounded by words",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T03",
+    "name": "Perspective tracked headline",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T04",
+    "name": "Curved word deformation",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T05",
+    "name": "Object-through-word interaction",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T06",
+    "name": "Silhouette poster layout",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T07",
+    "name": "Semantic word scaling",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T08",
+    "name": "Environmental microannotations",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T09",
+    "name": "Curved radial CTA",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T10",
+    "name": "Multiplane typography",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T01",
+    "name": "Numeric typography progression",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T02",
+    "name": "Point-to-particle transformation",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T03",
+    "name": "Distributed particle field",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T04",
+    "name": "Animated bracket framing",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T05",
+    "name": "Image inside typographic symbol",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T06",
+    "name": "Organic image-mask morph",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T07",
+    "name": "Voice orb simulation",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T08",
+    "name": "Expanding prompt input",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T09",
+    "name": "Circular media constellation",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T10",
+    "name": "Generative colored dots",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T11",
+    "name": "Shape-to-logo resolution",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T01",
+    "name": "RGB-lit scene typography",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T02",
+    "name": "Pixelated glyph reconstruction",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T03",
+    "name": "Distressed headline offset",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T04",
+    "name": "Software connection diagram",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T05",
+    "name": "Keyboard perspective typography",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T06",
+    "name": "Luminous timeline lettering",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T07",
+    "name": "Cylindrical word deformation",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T08",
+    "name": "Mixed-scale sentence layout",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T09",
+    "name": "Floating media environment",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T10",
+    "name": "Oversized numeric anchor",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T11",
+    "name": "Tracked cinematic CTA",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  }
+]

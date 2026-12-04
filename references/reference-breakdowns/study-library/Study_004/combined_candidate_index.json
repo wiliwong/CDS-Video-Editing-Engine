@@ -1,0 +1,2842 @@
+[
+  {
+    "candidate_id": "CDS-REF-001-T01",
+    "name": "Chromatic silhouette",
+    "reference": "CDS-REF-001",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-001-T02",
+    "name": "optical bloom",
+    "reference": "CDS-REF-001",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-001-T03",
+    "name": "geometry overlay",
+    "reference": "CDS-REF-001",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-001-T04",
+    "name": "wireframe",
+    "reference": "CDS-REF-001",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-001-T05",
+    "name": "associative match cut",
+    "reference": "CDS-REF-001",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-001-T06",
+    "name": "film texture",
+    "reference": "CDS-REF-001",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-001-T07",
+    "name": "macro punch-in",
+    "reference": "CDS-REF-001",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-001-T08",
+    "name": "volumetric light",
+    "reference": "CDS-REF-001",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-001-T09",
+    "name": "teal/ember grade.",
+    "reference": "CDS-REF-001",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-002-T01",
+    "name": "Microtype",
+    "reference": "CDS-REF-002",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-002-T02",
+    "name": "dot-led sentence",
+    "reference": "CDS-REF-002",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-002-T03",
+    "name": "gradient sphere",
+    "reference": "CDS-REF-002",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-002-T04",
+    "name": "desktop mockup",
+    "reference": "CDS-REF-002",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-002-T05",
+    "name": "white canvas cut",
+    "reference": "CDS-REF-002",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-002-T06",
+    "name": "negative space",
+    "reference": "CDS-REF-002",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-002-T07",
+    "name": "fade.",
+    "reference": "CDS-REF-002",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T01",
+    "name": "Continuous SVG thread",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T02",
+    "name": "ECG",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T03",
+    "name": "waveform",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T04",
+    "name": "looping spline",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T05",
+    "name": "multilingual grid",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T06",
+    "name": "keyword accent",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T07",
+    "name": "serif/sans pairing",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T08",
+    "name": "dithering",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T09",
+    "name": "duotone",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T10",
+    "name": "modular grid",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T11",
+    "name": "technical illustration",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T12",
+    "name": "panel wipe",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-003-T13",
+    "name": "portrait timeline.",
+    "reference": "CDS-REF-003",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T01",
+    "name": "Condensed headline",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T02",
+    "name": "distressed type",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T03",
+    "name": "scattered suspense type",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T04",
+    "name": "keyword emphasis",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T05",
+    "name": "newspaper clipping",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T06",
+    "name": "CRT mockup",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T07",
+    "name": "multiplane scene",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T08",
+    "name": "cutout montage",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T09",
+    "name": "particles",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T10",
+    "name": "flare",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T11",
+    "name": "perspective push",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T12",
+    "name": "illuminated card",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-004-T13",
+    "name": "archival grade.",
+    "reference": "CDS-REF-004",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T01",
+    "name": "Orbit carousel",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T02",
+    "name": "moodboard mosaic",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T03",
+    "name": "UI pills",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T04",
+    "name": "image ring",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T05",
+    "name": "swatch wheel",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T06",
+    "name": "color picker",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T07",
+    "name": "color-matched collection",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T08",
+    "name": "expanding wall",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T09",
+    "name": "occluded headline",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T10",
+    "name": "cursor typing",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T11",
+    "name": "mosaic transition",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T12",
+    "name": "shape match",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-005-T13",
+    "name": "radial dot logo.",
+    "reference": "CDS-REF-005",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T01",
+    "name": "Split screen",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T02",
+    "name": "three-panel composition",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T03",
+    "name": "multimedia collage",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T04",
+    "name": "research board",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T05",
+    "name": "interface scrolling",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T06",
+    "name": "stacked question",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T07",
+    "name": "yellow serif",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T08",
+    "name": "italic emphasis",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T09",
+    "name": "analog degradation",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T10",
+    "name": "posterization",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T11",
+    "name": "white captions",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T12",
+    "name": "black-backed subtitles",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-006-T13",
+    "name": "contextual B-roll.",
+    "reference": "CDS-REF-006",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T01",
+    "name": "Ornate frame",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T02",
+    "name": "artwork medallion",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T03",
+    "name": "curtain reveal",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T04",
+    "name": "parchment serif",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T05",
+    "name": "calligraphy",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T06",
+    "name": "behind-subject typography",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T07",
+    "name": "cutout composition",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T08",
+    "name": "parallax",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T09",
+    "name": "rotational blur",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T10",
+    "name": "painting-to-environment",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T11",
+    "name": "antique paper",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T12",
+    "name": "aperture",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T13",
+    "name": "virtual camera",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-007-T14",
+    "name": "painterly grade.",
+    "reference": "CDS-REF-007",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T01",
+    "name": "Calendar",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T02",
+    "name": "elastic date marker",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T03",
+    "name": "location card",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T04",
+    "name": "location list",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T05",
+    "name": "photo grid",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T06",
+    "name": "social mockup",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T07",
+    "name": "route ribbon",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T08",
+    "name": "circular marker",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T09",
+    "name": "highlighted title",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T10",
+    "name": "route-integrated type",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T11",
+    "name": "card expansion",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T12",
+    "name": "grid transition",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-008-T13",
+    "name": "camera tracking.",
+    "reference": "CDS-REF-008",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T01",
+    "name": "Dot matrix",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T02",
+    "name": "liquid displacement",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T03",
+    "name": "particle reconstruction",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T04",
+    "name": "rift",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T05",
+    "name": "floral dispersion",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T06",
+    "name": "warped grid",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T07",
+    "name": "mosaic replacement",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T08",
+    "name": "record wall",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T09",
+    "name": "bookshelf",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T10",
+    "name": "architectural camera",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T11",
+    "name": "blurred background",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T12",
+    "name": "preview window",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T13",
+    "name": "microcaptions",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-009-T14",
+    "name": "CTA highlight.",
+    "reference": "CDS-REF-009",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T01",
+    "name": "Radial labels",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T02",
+    "name": "cursor",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T03",
+    "name": "card cascade",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T04",
+    "name": "dock",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T05",
+    "name": "window reveal",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T06",
+    "name": "laptop mockup",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T07",
+    "name": "cropped type",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T08",
+    "name": "keyword glow",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T09",
+    "name": "signature lockup",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T10",
+    "name": "pixel reconstruction",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T11",
+    "name": "device reveal",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-010-T12",
+    "name": "contact card.",
+    "reference": "CDS-REF-010",
+    "status": "observed_or_inferred_candidate_not_implemented"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T01",
+    "name": "Historical technology montage",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T02",
+    "name": "Accumulating envelope sprites",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T03",
+    "name": "Stacked phone notifications",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T04",
+    "name": "Document highlight sweep",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T05",
+    "name": "CRT scanlines",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T06",
+    "name": "Iridescent UI halo",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T07",
+    "name": "Luminous logo reconstruction",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T08",
+    "name": "Virtual museum exhibition",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T09",
+    "name": "Icon color interpolation",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-011-T10",
+    "name": "Minimal early-access end card",
+    "reference": "CDS-REF-011",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T01",
+    "name": "Perspective background lettering",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T02",
+    "name": "Subject-masked oversized headline",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T03",
+    "name": "Stacked repeated words",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T04",
+    "name": "Curved conversational caption",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T05",
+    "name": "Radial presenter text",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T06",
+    "name": "Script and sans pairing",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T07",
+    "name": "Horizontal text motion blur",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T08",
+    "name": "Architectural text integration",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T09",
+    "name": "Headline extrusion",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T10",
+    "name": "Floating media cards",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T11",
+    "name": "Silhouette cutaway",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T12",
+    "name": "Directional blur",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T13",
+    "name": "Flash transition",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-012-T14",
+    "name": "Layered product cards",
+    "reference": "CDS-REF-012",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T01",
+    "name": "Blob tracking",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T02",
+    "name": "Datamoshing",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T03",
+    "name": "1-bit dithering",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T04",
+    "name": "Fukibokashi gradient",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T05",
+    "name": "ASCII art",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T06",
+    "name": "Y2K chrome lettering",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T07",
+    "name": "CRT emulation",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T08",
+    "name": "Xerox art",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-013-T09",
+    "name": "Hand-drawn rotoscoping",
+    "reference": "CDS-REF-013",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T01",
+    "name": "Animated alignment guides",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T02",
+    "name": "Individual glyph positioning",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T03",
+    "name": "Silhouette identity layout",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T04",
+    "name": "Illustrated eye blink",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T05",
+    "name": "Procedural iris texture",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T06",
+    "name": "Pupil shape morph",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T07",
+    "name": "Rotating role labels",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T08",
+    "name": "Proofreading underline",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T09",
+    "name": "Cursor interaction",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-014-T10",
+    "name": "Microtype signature",
+    "reference": "CDS-REF-014",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T01",
+    "name": "Multistyle glyph morph",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T02",
+    "name": "Neon edge glow",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T03",
+    "name": "Cursor button activation",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T04",
+    "name": "Prompt typing",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T05",
+    "name": "Loading status sequence",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T06",
+    "name": "Social video preview card",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T07",
+    "name": "Animated performance bars",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-015-T08",
+    "name": "Metric highlight",
+    "reference": "CDS-REF-015",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T01",
+    "name": "Selective red isolation",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T02",
+    "name": "Perspective tracked headline",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T03",
+    "name": "Architectural surface text",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T04",
+    "name": "Neon script sign",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T05",
+    "name": "Condensed and handwritten pairing",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T06",
+    "name": "Camera-linked text",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T07",
+    "name": "Atmospheric grain",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T08",
+    "name": "High contrast monochrome",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T09",
+    "name": "Foreground text occlusion",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-016-T10",
+    "name": "Environmental bloom",
+    "reference": "CDS-REF-016",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-017-T01",
+    "name": "Multitrack event scheduling",
+    "reference": "CDS-REF-017",
+    "status": "candidate_not_implemented",
+    "evidence": "visible timeline; proposed workflow"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T01",
+    "name": "Diagonal typography wallpaper",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T02",
+    "name": "Subject surrounded by words",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T03",
+    "name": "Perspective tracked headline",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T04",
+    "name": "Curved word deformation",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T05",
+    "name": "Object-through-word interaction",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T06",
+    "name": "Silhouette poster layout",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T07",
+    "name": "Semantic word scaling",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T08",
+    "name": "Environmental microannotations",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T09",
+    "name": "Curved radial CTA",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-018-T10",
+    "name": "Multiplane typography",
+    "reference": "CDS-REF-018",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T01",
+    "name": "Numeric typography progression",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T02",
+    "name": "Point-to-particle transformation",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T03",
+    "name": "Distributed particle field",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T04",
+    "name": "Animated bracket framing",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T05",
+    "name": "Image inside typographic symbol",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T06",
+    "name": "Organic image-mask morph",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T07",
+    "name": "Voice orb simulation",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T08",
+    "name": "Expanding prompt input",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T09",
+    "name": "Circular media constellation",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T10",
+    "name": "Generative colored dots",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-019-T11",
+    "name": "Shape-to-logo resolution",
+    "reference": "CDS-REF-019",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T01",
+    "name": "RGB-lit scene typography",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T02",
+    "name": "Pixelated glyph reconstruction",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T03",
+    "name": "Distressed headline offset",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T04",
+    "name": "Software connection diagram",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T05",
+    "name": "Keyboard perspective typography",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T06",
+    "name": "Luminous timeline lettering",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T07",
+    "name": "Cylindrical word deformation",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T08",
+    "name": "Mixed-scale sentence layout",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T09",
+    "name": "Floating media environment",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T10",
+    "name": "Oversized numeric anchor",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-020-T11",
+    "name": "Tracked cinematic CTA",
+    "reference": "CDS-REF-020",
+    "status": "candidate_not_implemented",
+    "evidence": "visible sampled frames; implementation inferred"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T01",
+    "name": "Reflective device mockup",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Perspective-map the screen, mirror its content on the floor, fade reflection with gradient"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T02",
+    "name": "Procedural wave terrain",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Displace mesh vertices with seeded sine/noise functions"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T03",
+    "name": "Sphere interaction with terrain",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Synchronize sphere path and local mesh displacement"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T04",
+    "name": "Technical grid sweep",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate line over SVG grid"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T05",
+    "name": "Animated numerical percentage",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Interpolate numeric value with easing and format consistently"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T06",
+    "name": "Circular progress counter",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Map normalized progress to arc length"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T07",
+    "name": "Rising bar chart",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Stagger bar height and trend line"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T08",
+    "name": "Particle turbulence",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use deterministic vector field"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T09",
+    "name": "Concentric particle rings",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Distribute particles by polar coordinates"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T10",
+    "name": "Orbiting geometric nodes",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate radial positions and connections"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T11",
+    "name": "Interface depth stack",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate card transforms and shadows"
+  },
+  {
+    "candidate_id": "CDS-REF-021-T12",
+    "name": "Reactive screen illumination",
+    "reference": "CDS-REF-021",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Sample screen colors for ambient glow"
+  },
+  {
+    "candidate_id": "CDS-REF-022-T01",
+    "name": "Horizontal eye-strip collage",
+    "reference": "CDS-REF-022",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Clip multiple images in adjacent rectangles"
+  },
+  {
+    "candidate_id": "CDS-REF-022-T02",
+    "name": "Editorial guide grid",
+    "reference": "CDS-REF-022",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "SVG guides aligned to layout"
+  },
+  {
+    "candidate_id": "CDS-REF-022-T03",
+    "name": "Narrow portrait slit reveal",
+    "reference": "CDS-REF-022",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate clipping rectangle"
+  },
+  {
+    "candidate_id": "CDS-REF-022-T04",
+    "name": "Fragmented facial imagery",
+    "reference": "CDS-REF-022",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Translate independent horizontal slices"
+  },
+  {
+    "candidate_id": "CDS-REF-022-T05",
+    "name": "Modular archival footage",
+    "reference": "CDS-REF-022",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use grid-aligned video containers"
+  },
+  {
+    "candidate_id": "CDS-REF-022-T06",
+    "name": "Blue duotone performer",
+    "reference": "CDS-REF-022",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Map luminance to two colors"
+  },
+  {
+    "candidate_id": "CDS-REF-022-T07",
+    "name": "Orange crowd treatment",
+    "reference": "CDS-REF-022",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Apply warm duotone"
+  },
+  {
+    "candidate_id": "CDS-REF-022-T08",
+    "name": "Italic editorial interlude",
+    "reference": "CDS-REF-022",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use serif italic and negative space"
+  },
+  {
+    "candidate_id": "CDS-REF-022-T09",
+    "name": "Segmented portrait reconstruction",
+    "reference": "CDS-REF-022",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Sample common image in independent grid cells"
+  },
+  {
+    "candidate_id": "CDS-REF-022-T10",
+    "name": "Object-integrated CTA",
+    "reference": "CDS-REF-022",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Planar track and mask physical surface"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T01",
+    "name": "Pixel-art object orbit and dispersion",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use nearest-neighbor scaling and polar layout"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T02",
+    "name": "Thermal-gradient silhouette",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Map masked luminance to orange gradient"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T03",
+    "name": "Four-point light flare",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate star-shaped SVG with bloom"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T04",
+    "name": "Animated hand silhouette",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use hand alpha footage or rigged illustration"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T05",
+    "name": "Pixel-art keyword pairing",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Synchronize sprite and text entrance"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T06",
+    "name": "Typography baseline guides",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate guide lines and glyph positions"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T07",
+    "name": "Scattered glyph reconstruction",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Seed positions and interpolate to text layout"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T08",
+    "name": "Object collection compression",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Interpolate sprite layout to horizontal cluster"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T09",
+    "name": "Analog vignette",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Apply radial attenuation and grain"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T10",
+    "name": "Semantic iconography",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Select icons tied to narration"
+  },
+  {
+    "candidate_id": "CDS-REF-023-T11",
+    "name": "Alternating editorial scenes",
+    "reference": "CDS-REF-023",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Alternate coherent light and dark palettes"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T01",
+    "name": "Highlighted editorial label",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Rotate accent rectangle behind text"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T02",
+    "name": "Subject-isolated studio composition",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Segment subject and add contact shadow"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T03",
+    "name": "Glyph scramble reveal",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Seed character substitution and converge to target"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T04",
+    "name": "Luminous rounded interface frame",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Layer gradient border and glow"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T05",
+    "name": "Negative performance indicator",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate directional arrow and color"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T06",
+    "name": "Cellular sphere visualization",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use spherical procedural texture"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T07",
+    "name": "Floating square particles",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Seed sprite movement"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T08",
+    "name": "Radial network diagram",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate edges from central node"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T09",
+    "name": "Corner-bracket word framing",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate SVG corner guides"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T10",
+    "name": "Oversized financial counter",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Interpolate verified numeric value"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T11",
+    "name": "Application icon cluster",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Stagger icon entrance"
+  },
+  {
+    "candidate_id": "CDS-REF-024-T12",
+    "name": "Four-direction style comparison",
+    "reference": "CDS-REF-024",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Compose four synchronized layouts"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T01",
+    "name": "Physical paper cutout",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Texture alpha cutouts with soft uneven shadows"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T02",
+    "name": "Handmade sticker placement",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Track surface and composite behind hand mask"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T03",
+    "name": "Tactile stop motion",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Quantize keyframes and seed small variations"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T04",
+    "name": "Overhead tabletop composition",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Match flat-lay geometry and shadow"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T05",
+    "name": "Chess metaphor storytelling",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Select footage based on narrative meaning"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T06",
+    "name": "Macro object typography",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Respect focus and subject position"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T07",
+    "name": "Floating software preview",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Track UI card beside object"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T08",
+    "name": "Stretched headline",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate independent glyph scaling"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T09",
+    "name": "Handwritten emphasis",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Reveal SVG stroke by path length"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T10",
+    "name": "Radial software icon arrangement",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use orbit layout"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T11",
+    "name": "Physical command labels",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use textured paper strips and placement motion"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T12",
+    "name": "Alternating serif and sans sentence",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Style words independently"
+  },
+  {
+    "candidate_id": "CDS-REF-025-T13",
+    "name": "Soft cinematic captions",
+    "reference": "CDS-REF-025",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use small legible white text with restrained shadow"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T01",
+    "name": "Animated text selection handles",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Position handles from glyph bounds"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T02",
+    "name": "Editing context menu",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Stagger menu appearance anchored to selection"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T03",
+    "name": "Location proximity indicator",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate concentric circles"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T04",
+    "name": "Distance counter",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Interpolate distance with units"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T05",
+    "name": "Concentric circular typography",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use SVG textPath"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T06",
+    "name": "Camera shutter interface",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate shutter button and camera frame"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T07",
+    "name": "Rounded-square aperture",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Clip footage to animated rounded rectangle"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T08",
+    "name": "Floating document preview",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Transform cards with subtle perspective"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T09",
+    "name": "Infinite design canvas",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Pan and zoom virtual canvas"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T10",
+    "name": "Inline symbol replacement",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use mixed text and icon layout"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T11",
+    "name": "Semantic direction arrows",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate arrow relative to sentence"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T12",
+    "name": "Expanding message bubbles",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Measure text and animate bubble bounds"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T13",
+    "name": "Timestamp messaging narrative",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Sequence dates and message cards"
+  },
+  {
+    "candidate_id": "CDS-REF-026-T14",
+    "name": "Digital text disappearance",
+    "reference": "CDS-REF-026",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Apply seeded fragment mask"
+  },
+  {
+    "candidate_id": "CDS-REF-027-T01",
+    "name": "Video inside typography",
+    "reference": "CDS-REF-027",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Rasterize glyph alpha and composite video through it"
+  },
+  {
+    "candidate_id": "CDS-REF-027-T02",
+    "name": "Microphone numeric layering",
+    "reference": "CDS-REF-027",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Place object alpha over number"
+  },
+  {
+    "candidate_id": "CDS-REF-027-T03",
+    "name": "Repeated stopwatch",
+    "reference": "CDS-REF-027",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Stagger SVG objects"
+  },
+  {
+    "candidate_id": "CDS-REF-027-T04",
+    "name": "Directional filmstrip wipe",
+    "reference": "CDS-REF-027",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Translate strips with motion blur"
+  },
+  {
+    "candidate_id": "CDS-REF-027-T05",
+    "name": "Audio waveform timeline",
+    "reference": "CDS-REF-027",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Extract source amplitude windows and render"
+  },
+  {
+    "candidate_id": "CDS-REF-027-T06",
+    "name": "Synchronized filmstrip",
+    "reference": "CDS-REF-027",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Sample frame thumbnails at exact timeline positions"
+  },
+  {
+    "candidate_id": "CDS-REF-027-T07",
+    "name": "Retro television mockup",
+    "reference": "CDS-REF-027",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Perspective-map footage inside screen"
+  },
+  {
+    "candidate_id": "CDS-REF-027-T08",
+    "name": "Hand smartphone interaction",
+    "reference": "CDS-REF-027",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Composite hand mask and contact shadow"
+  },
+  {
+    "candidate_id": "CDS-REF-027-T09",
+    "name": "Distributed semantic captions",
+    "reference": "CDS-REF-027",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Position words based on layout and timing"
+  },
+  {
+    "candidate_id": "CDS-REF-027-T10",
+    "name": "Contrasting statement layout",
+    "reference": "CDS-REF-027",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Center media with paired text blocks"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T01",
+    "name": "Cosmic accretion disc",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use 3D geometry or prerendered original VFX"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T02",
+    "name": "Black-hole lensing appearance",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use radial displacement shader as artistic approximation"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T03",
+    "name": "Procedural star field",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Seed particle distribution"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T04",
+    "name": "Volumetric nebula",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use noise-driven shader or prerendered media"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T05",
+    "name": "Planetary rim illumination",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use sphere shading and Fresnel glow"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T06",
+    "name": "Atmospheric energy vortex",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate curved particle paths"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T07",
+    "name": "Fluid color clouds",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use noise displacement and gradients"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T08",
+    "name": "Galaxy rotation",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Rotate layered star textures"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T09",
+    "name": "Monochrome-to-color reveal",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate saturation and color map"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T10",
+    "name": "Symmetrical planetary composition",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Mirror framing and geometry"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T11",
+    "name": "Cinematic bloom",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Blur thresholded highlights and add"
+  },
+  {
+    "candidate_id": "CDS-REF-028-T12",
+    "name": "Deep-space camera drift",
+    "reference": "CDS-REF-028",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate virtual camera slowly"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T01",
+    "name": "Facial landmark alignment",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Detect eye landmarks and normalize scale and rotation"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T02",
+    "name": "Eye-anchored replacement",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Affine warp portrait to shared eye anchors"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T03",
+    "name": "Rectangular facial mask",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate clip rectangle independently of image"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T04",
+    "name": "Multi-portrait reconstruction",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Composite aligned fragments in z-order"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T05",
+    "name": "Cross-species collage",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Manually align corresponding features"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T06",
+    "name": "Desaturated portrait",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Luminance-based color remapping"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T07",
+    "name": "Handwritten annotation",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "SVG stroke reveal"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T08",
+    "name": "Reflective runway",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Mirror video with alpha gradient"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T09",
+    "name": "Tutorial comparison",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Synchronize two media panels"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T10",
+    "name": "Serif keyword emphasis",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Pair italic serif with sans-serif"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T11",
+    "name": "Mask-slide transition",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Move clip boundary over stationary media"
+  },
+  {
+    "candidate_id": "CDS-REF-029-T12",
+    "name": "Layer-stack demonstration",
+    "reference": "CDS-REF-029",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Reveal layers sequentially"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T01",
+    "name": "Glyph choreography",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate per-character x y rotation to target"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T02",
+    "name": "Luminous orbital stroke",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate SVG path with additive blur"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T03",
+    "name": "Outline word selection",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Fit outline to word bounding box"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T04",
+    "name": "Contrasting punctuation",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Style punctuation separately"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T05",
+    "name": "Projector vignette",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Radial gradient with grain"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T06",
+    "name": "Quotation composition",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate isolated quote glyphs"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T07",
+    "name": "Eye illustration",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "SVG ellipse and pupil"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T08",
+    "name": "Music waveform",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Map source amplitude to path"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T09",
+    "name": "Staff layout",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Draw parallel guide lines"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T10",
+    "name": "Curved trajectory",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Move sprite along Bezier"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T11",
+    "name": "Magenta accent object",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Selective palette mapping"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T12",
+    "name": "Tilted illustration cards",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Stagger rotation and translation"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T13",
+    "name": "Radial bloom",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Layer blurred radial gradients"
+  },
+  {
+    "candidate_id": "CDS-REF-030-T14",
+    "name": "Particle-to-symbol",
+    "reference": "CDS-REF-030",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Interpolate seeded particles to target silhouette"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T01",
+    "name": "Circular presenter window",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Clip video with animated circle"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T02",
+    "name": "Presenter inside interface",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Shared coordinate layout"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T03",
+    "name": "Translucent UI overlay",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Composite semi-transparent panels"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T04",
+    "name": "Luminous torus",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Three.js torus with emissive material"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T05",
+    "name": "Floating color picker",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Gradient panel and tracked cursor"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T06",
+    "name": "Handwritten annotation",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Reveal SVG strokes"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T07",
+    "name": "Mixed serif sentence",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Align word baselines"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T08",
+    "name": "Semantic foreground keyword",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate selected transcript word"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T09",
+    "name": "Software workflow",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Connect UI cards with path arrows"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T10",
+    "name": "Motion retrospective",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Grid prior render clips"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T11",
+    "name": "Footage-aware palette",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Sample representative footage colors"
+  },
+  {
+    "candidate_id": "CDS-REF-031-T12",
+    "name": "Outlined typography",
+    "reference": "CDS-REF-031",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate stroke opacity and fill"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T01",
+    "name": "Luminous rotoscope",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Segment subject and add glow to mask edges"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T02",
+    "name": "Hand-drawn arrows",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate irregular SVG strokes"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T03",
+    "name": "Silhouette echo",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Repeat delayed subject alpha frames"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T04",
+    "name": "Eye-pattern repetition",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Tile cropped eye imagery"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T05",
+    "name": "Inverted monochrome",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Invert grayscale luminance"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T06",
+    "name": "Skeleton collage",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Layer licensed cutout with textures"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T07",
+    "name": "Running character",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate sprite along baseline"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T08",
+    "name": "Letterbox aperture",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate top/bottom masks"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T09",
+    "name": "Isolated flower",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Composite cutout on black"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T10",
+    "name": "Electric fracture",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Seed jagged path and additive glow"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T11",
+    "name": "Fireworks montage",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use licensed or original footage"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T12",
+    "name": "Opposing text positions",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Anchor two words at opposite edges"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T13",
+    "name": "Strikethrough emphasis",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate red stroke"
+  },
+  {
+    "candidate_id": "CDS-REF-032-T14",
+    "name": "Photocopy texture",
+    "reference": "CDS-REF-032",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Threshold image and add seeded grain"
+  },
+  {
+    "candidate_id": "CDS-REF-033-T01",
+    "name": "Pixel-stepped mask",
+    "reference": "CDS-REF-033",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Quantize alpha to grid"
+  },
+  {
+    "candidate_id": "CDS-REF-033-T02",
+    "name": "Conversational captions",
+    "reference": "CDS-REF-033",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Align text to transcript timing"
+  },
+  {
+    "candidate_id": "CDS-REF-033-T03",
+    "name": "Annotated diagram",
+    "reference": "CDS-REF-033",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Anchor labels to illustration"
+  },
+  {
+    "candidate_id": "CDS-REF-033-T04",
+    "name": "Anatomical illustration",
+    "reference": "CDS-REF-033",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use verified licensed illustration"
+  },
+  {
+    "candidate_id": "CDS-REF-033-T05",
+    "name": "Black word interlude",
+    "reference": "CDS-REF-033",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Fade and scale text on dark canvas"
+  },
+  {
+    "candidate_id": "CDS-REF-033-T06",
+    "name": "Contextual media replacement",
+    "reference": "CDS-REF-033",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Select by narrative meaning"
+  },
+  {
+    "candidate_id": "CDS-REF-033-T07",
+    "name": "Opposing concept labels",
+    "reference": "CDS-REF-033",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Balance labels around visual"
+  },
+  {
+    "candidate_id": "CDS-REF-033-T08",
+    "name": "Speaker cutaway",
+    "reference": "CDS-REF-033",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Insert contextual media at semantic beat"
+  },
+  {
+    "candidate_id": "CDS-REF-033-T09",
+    "name": "Subtle grid",
+    "reference": "CDS-REF-033",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Draw low-opacity guides"
+  },
+  {
+    "candidate_id": "CDS-REF-033-T10",
+    "name": "Progressive sentence",
+    "reference": "CDS-REF-033",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Reveal timed tokens"
+  },
+  {
+    "candidate_id": "CDS-REF-034-T01",
+    "name": "Planetary horizon",
+    "reference": "CDS-REF-034",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Layer ellipse and radial gradients"
+  },
+  {
+    "candidate_id": "CDS-REF-034-T02",
+    "name": "Atmospheric falloff",
+    "reference": "CDS-REF-034",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate gradient opacity"
+  },
+  {
+    "candidate_id": "CDS-REF-034-T03",
+    "name": "Illuminated border",
+    "reference": "CDS-REF-034",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Gradient stroke and restrained bloom"
+  },
+  {
+    "candidate_id": "CDS-REF-034-T04",
+    "name": "Expanding prompt",
+    "reference": "CDS-REF-034",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Interpolate input width"
+  },
+  {
+    "candidate_id": "CDS-REF-034-T05",
+    "name": "Interface camera tracking",
+    "reference": "CDS-REF-034",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate viewport transform"
+  },
+  {
+    "candidate_id": "CDS-REF-034-T06",
+    "name": "Cursor submission",
+    "reference": "CDS-REF-034",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Keyframe cursor and button state"
+  },
+  {
+    "candidate_id": "CDS-REF-034-T07",
+    "name": "Thumbnail expansion",
+    "reference": "CDS-REF-034",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Interpolate clip bounds and scale"
+  },
+  {
+    "candidate_id": "CDS-REF-034-T08",
+    "name": "Glass label",
+    "reference": "CDS-REF-034",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Use translucent panel and blur"
+  },
+  {
+    "candidate_id": "CDS-REF-034-T09",
+    "name": "Logo reveal",
+    "reference": "CDS-REF-034",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate opacity and scale"
+  },
+  {
+    "candidate_id": "CDS-REF-034-T10",
+    "name": "Recurring light motif",
+    "reference": "CDS-REF-034",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Reuse consistent gradient system"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T01",
+    "name": "Elastic bounce",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Damped gravity with squash and stretch"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T02",
+    "name": "Trajectory",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "SVG Bezier with synchronized sprite"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T03",
+    "name": "Impact typography",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Stagger large text transforms"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T04",
+    "name": "Circle-starburst",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Interpolate radial polygon vertices"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T05",
+    "name": "Chromatic registration",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Offset color layers"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T06",
+    "name": "Isometric cube",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Project 3D geometry"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T07",
+    "name": "Segmented cube",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate independent cube pieces"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T08",
+    "name": "Halftone ring",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Radial distance controls dot radius"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T09",
+    "name": "Multicolor spline",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Animate multiple SVG strokes"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T10",
+    "name": "Spring toggle",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Interpolate thumb position"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T11",
+    "name": "Percentage counter",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Ease integer values"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T12",
+    "name": "Radial sunburst",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Rotate procedural rays"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T13",
+    "name": "Planetary orbit",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Elliptical position and independent phase"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T14",
+    "name": "Glyph reconstruction",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Transform characters to target positions"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T15",
+    "name": "Editorial title",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Pair bold condensed and italic serif"
+  },
+  {
+    "candidate_id": "CDS-REF-035-T16",
+    "name": "Microtypography frame",
+    "reference": "CDS-REF-035",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "Anchor small labels to safe margins"
+  }
+]

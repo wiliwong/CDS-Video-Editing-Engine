@@ -1,0 +1,818 @@
+[
+  {
+    "candidate_id": "CDS-REF-036-T01",
+    "name": "Retro serif stagger",
+    "reference": "CDS-REF-036",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "animate word offsets and opacity"
+  },
+  {
+    "candidate_id": "CDS-REF-036-T02",
+    "name": "Horse sprite repetition",
+    "reference": "CDS-REF-036",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "cycle transparent silhouettes across a modular grid"
+  },
+  {
+    "candidate_id": "CDS-REF-036-T03",
+    "name": "Planet text halo",
+    "reference": "CDS-REF-036",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "position glyphs on circular path"
+  },
+  {
+    "candidate_id": "CDS-REF-036-T04",
+    "name": "Perception rings",
+    "reference": "CDS-REF-036",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "expand concentric strokes from profile anchor"
+  },
+  {
+    "candidate_id": "CDS-REF-036-T05",
+    "name": "Paper interlude",
+    "reference": "CDS-REF-036",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "composite grain and warm off-white canvas"
+  },
+  {
+    "candidate_id": "CDS-REF-036-T06",
+    "name": "Illustrated landscape",
+    "reference": "CDS-REF-036",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "repeat sprites against static horizon"
+  },
+  {
+    "candidate_id": "CDS-REF-037-T01",
+    "name": "Optical streak",
+    "reference": "CDS-REF-037",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "additive directional gradient"
+  },
+  {
+    "candidate_id": "CDS-REF-037-T02",
+    "name": "Iris match cut",
+    "reference": "CDS-REF-037",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "align circular focal points"
+  },
+  {
+    "candidate_id": "CDS-REF-037-T03",
+    "name": "Cosmic tunnel",
+    "reference": "CDS-REF-037",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "radial perspective particles"
+  },
+  {
+    "candidate_id": "CDS-REF-037-T04",
+    "name": "Luminous silhouette",
+    "reference": "CDS-REF-037",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "edge mask and bloom"
+  },
+  {
+    "candidate_id": "CDS-REF-037-T05",
+    "name": "Electrical hands",
+    "reference": "CDS-REF-037",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "tracked energy paths"
+  },
+  {
+    "candidate_id": "CDS-REF-037-T06",
+    "name": "Exposure transition",
+    "reference": "CDS-REF-037",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "keyframe luminance"
+  },
+  {
+    "candidate_id": "CDS-REF-038-T01",
+    "name": "Fragmented environment",
+    "reference": "CDS-REF-038",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "radial photo planes"
+  },
+  {
+    "candidate_id": "CDS-REF-038-T02",
+    "name": "Red silhouette",
+    "reference": "CDS-REF-038",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "segmentation and solid fill"
+  },
+  {
+    "candidate_id": "CDS-REF-038-T03",
+    "name": "Luminous cutout",
+    "reference": "CDS-REF-038",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "alpha mask and glow"
+  },
+  {
+    "candidate_id": "CDS-REF-038-T04",
+    "name": "Nebula recolor",
+    "reference": "CDS-REF-038",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "animate gradient map"
+  },
+  {
+    "candidate_id": "CDS-REF-038-T05",
+    "name": "Iris composite",
+    "reference": "CDS-REF-038",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "circular landmark mask"
+  },
+  {
+    "candidate_id": "CDS-REF-038-T06",
+    "name": "Negative portrait",
+    "reference": "CDS-REF-038",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "invert luminance and apply contrast"
+  },
+  {
+    "candidate_id": "CDS-REF-039-T01",
+    "name": "Cylindrical text ribbon",
+    "reference": "CDS-REF-039",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "texture map on cylinder"
+  },
+  {
+    "candidate_id": "CDS-REF-039-T02",
+    "name": "Wireframe tunnel",
+    "reference": "CDS-REF-039",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "3D grid and virtual camera"
+  },
+  {
+    "candidate_id": "CDS-REF-039-T03",
+    "name": "Text rings",
+    "reference": "CDS-REF-039",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "independently rotate curved mesh"
+  },
+  {
+    "candidate_id": "CDS-REF-039-T04",
+    "name": "Extruded typography",
+    "reference": "CDS-REF-039",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "font outlines to meshes"
+  },
+  {
+    "candidate_id": "CDS-REF-039-T05",
+    "name": "Letter tiles",
+    "reference": "CDS-REF-039",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "seeded planes with glyph textures"
+  },
+  {
+    "candidate_id": "CDS-REF-039-T06",
+    "name": "Striped torus",
+    "reference": "CDS-REF-039",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "procedural material"
+  },
+  {
+    "candidate_id": "CDS-REF-039-T07",
+    "name": "Shape swarm",
+    "reference": "CDS-REF-039",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "seeded 3D positions"
+  },
+  {
+    "candidate_id": "CDS-REF-039-T08",
+    "name": "Camera fly-through",
+    "reference": "CDS-REF-039",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "interpolate camera pose"
+  },
+  {
+    "candidate_id": "CDS-REF-040-T01",
+    "name": "Microtypography",
+    "reference": "CDS-REF-040",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "small aligned metadata with mobile readability checks"
+  },
+  {
+    "candidate_id": "CDS-REF-040-T02",
+    "name": "Image-strip repetition",
+    "reference": "CDS-REF-040",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "repeated cropped media"
+  },
+  {
+    "candidate_id": "CDS-REF-040-T03",
+    "name": "Radial guides",
+    "reference": "CDS-REF-040",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "SVG construction lines"
+  },
+  {
+    "candidate_id": "CDS-REF-040-T04",
+    "name": "Pixel chess silhouette",
+    "reference": "CDS-REF-040",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "nearest neighbor mask"
+  },
+  {
+    "candidate_id": "CDS-REF-040-T05",
+    "name": "Sculpture cutout",
+    "reference": "CDS-REF-040",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "isolated alpha asset"
+  },
+  {
+    "candidate_id": "CDS-REF-040-T06",
+    "name": "Asymmetric grid",
+    "reference": "CDS-REF-040",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "modular media layout"
+  },
+  {
+    "candidate_id": "CDS-REF-041-T01",
+    "name": "Elastic button",
+    "reference": "CDS-REF-041",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "damped spring width and radius"
+  },
+  {
+    "candidate_id": "CDS-REF-041-T02",
+    "name": "Cursor ripple",
+    "reference": "CDS-REF-041",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "radial opacity decay"
+  },
+  {
+    "candidate_id": "CDS-REF-041-T03",
+    "name": "Action menu",
+    "reference": "CDS-REF-041",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "stagger pill entrances"
+  },
+  {
+    "candidate_id": "CDS-REF-041-T04",
+    "name": "Waveform morph",
+    "reference": "CDS-REF-041",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "interpolate compatible paths"
+  },
+  {
+    "candidate_id": "CDS-REF-041-T05",
+    "name": "Easing graph",
+    "reference": "CDS-REF-041",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "marker along cubic curve"
+  },
+  {
+    "candidate_id": "CDS-REF-041-T06",
+    "name": "Curved text",
+    "reference": "CDS-REF-041",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "position glyphs on spline"
+  },
+  {
+    "candidate_id": "CDS-REF-041-T07",
+    "name": "Logo assembly",
+    "reference": "CDS-REF-041",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "align original geometric shapes"
+  },
+  {
+    "candidate_id": "CDS-REF-042-T01",
+    "name": "Keyboard typography",
+    "reference": "CDS-REF-042",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "planar tracking"
+  },
+  {
+    "candidate_id": "CDS-REF-042-T02",
+    "name": "Macro cutaway",
+    "reference": "CDS-REF-042",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "match focal positions"
+  },
+  {
+    "candidate_id": "CDS-REF-042-T03",
+    "name": "Spatial cards",
+    "reference": "CDS-REF-042",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "video textures on 3D planes"
+  },
+  {
+    "candidate_id": "CDS-REF-042-T04",
+    "name": "Subject occlusion",
+    "reference": "CDS-REF-042",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "composite segmented foreground"
+  },
+  {
+    "candidate_id": "CDS-REF-042-T05",
+    "name": "Light spill",
+    "reference": "CDS-REF-042",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "localized color glow"
+  },
+  {
+    "candidate_id": "CDS-REF-042-T06",
+    "name": "Depth blur",
+    "reference": "CDS-REF-042",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "distance-aware blur pass"
+  },
+  {
+    "candidate_id": "CDS-REF-043-T01",
+    "name": "Object oscillation",
+    "reference": "CDS-REF-043",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "amplitude frequency phase per object"
+  },
+  {
+    "candidate_id": "CDS-REF-043-T02",
+    "name": "Central anchor",
+    "reference": "CDS-REF-043",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "shared coordinates"
+  },
+  {
+    "candidate_id": "CDS-REF-043-T03",
+    "name": "Media stack",
+    "reference": "CDS-REF-043",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "depth ordering and rotations"
+  },
+  {
+    "candidate_id": "CDS-REF-043-T04",
+    "name": "Panel isolation",
+    "reference": "CDS-REF-043",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "crop relevant controls"
+  },
+  {
+    "candidate_id": "CDS-REF-043-T05",
+    "name": "Code demonstration",
+    "reference": "CDS-REF-043",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "reveal monospace syntax"
+  },
+  {
+    "candidate_id": "CDS-REF-043-T06",
+    "name": "Interface spotlight",
+    "reference": "CDS-REF-043",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "blur nonessential regions"
+  },
+  {
+    "candidate_id": "CDS-REF-044-T01",
+    "name": "Iridescent material",
+    "reference": "CDS-REF-044",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "view-dependent color shader"
+  },
+  {
+    "candidate_id": "CDS-REF-044-T02",
+    "name": "Packaging rotation",
+    "reference": "CDS-REF-044",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "textured box mesh"
+  },
+  {
+    "candidate_id": "CDS-REF-044-T03",
+    "name": "Glass card",
+    "reference": "CDS-REF-044",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "layered gradients and edge glow"
+  },
+  {
+    "candidate_id": "CDS-REF-044-T04",
+    "name": "Patterned cube",
+    "reference": "CDS-REF-044",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "procedural face texture"
+  },
+  {
+    "candidate_id": "CDS-REF-044-T05",
+    "name": "Sphere swarm",
+    "reference": "CDS-REF-044",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "seeded 3D geometry"
+  },
+  {
+    "candidate_id": "CDS-REF-044-T06",
+    "name": "Triangular aperture",
+    "reference": "CDS-REF-044",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "polygon clipping"
+  },
+  {
+    "candidate_id": "CDS-REF-044-T07",
+    "name": "Fluid texture",
+    "reference": "CDS-REF-044",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "animated displacement"
+  },
+  {
+    "candidate_id": "CDS-REF-044-T08",
+    "name": "Pastel environment",
+    "reference": "CDS-REF-044",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "multistop gradients"
+  },
+  {
+    "candidate_id": "CDS-REF-045-T01",
+    "name": "Archival framing",
+    "reference": "CDS-REF-045",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "source-verified photos with crop and motion"
+  },
+  {
+    "candidate_id": "CDS-REF-045-T02",
+    "name": "Semantic headline",
+    "reference": "CDS-REF-045",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "keyword scale and position"
+  },
+  {
+    "candidate_id": "CDS-REF-045-T03",
+    "name": "Retro game",
+    "reference": "CDS-REF-045",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "original or licensed visual recreation"
+  },
+  {
+    "candidate_id": "CDS-REF-045-T04",
+    "name": "Code reflection",
+    "reference": "CDS-REF-045",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "perspective overlay and blend"
+  },
+  {
+    "candidate_id": "CDS-REF-045-T05",
+    "name": "Historical website",
+    "reference": "CDS-REF-045",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "verified screenshot framing"
+  },
+  {
+    "candidate_id": "CDS-REF-045-T06",
+    "name": "Minimal CTA",
+    "reference": "CDS-REF-045",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "centered text on black"
+  },
+  {
+    "candidate_id": "CDS-REF-046-T01",
+    "name": "Luxury object isolation",
+    "reference": "CDS-REF-046",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "alpha cutout and shadow"
+  },
+  {
+    "candidate_id": "CDS-REF-046-T02",
+    "name": "Architectural echoes",
+    "reference": "CDS-REF-046",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "repeated layers and opacity decay"
+  },
+  {
+    "candidate_id": "CDS-REF-046-T03",
+    "name": "Botanical radial blur",
+    "reference": "CDS-REF-046",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "polar displacement"
+  },
+  {
+    "candidate_id": "CDS-REF-046-T04",
+    "name": "Golden silhouette",
+    "reference": "CDS-REF-046",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "mask on lit texture"
+  },
+  {
+    "candidate_id": "CDS-REF-046-T05",
+    "name": "Triangle collage",
+    "reference": "CDS-REF-046",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "nested polygon masks"
+  },
+  {
+    "candidate_id": "CDS-REF-046-T06",
+    "name": "Iris flower",
+    "reference": "CDS-REF-046",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "center-aligned image composite"
+  },
+  {
+    "candidate_id": "CDS-REF-046-T07",
+    "name": "Liquid rings",
+    "reference": "CDS-REF-046",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "radial displacement"
+  },
+  {
+    "candidate_id": "CDS-REF-046-T08",
+    "name": "Luxury lockup",
+    "reference": "CDS-REF-046",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "restrained serif type"
+  },
+  {
+    "candidate_id": "CDS-REF-047-T01",
+    "name": "Radial profile halo",
+    "reference": "CDS-REF-047",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "mask and radial gradient"
+  },
+  {
+    "candidate_id": "CDS-REF-047-T02",
+    "name": "Artifact match cut",
+    "reference": "CDS-REF-047",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "align coin centers"
+  },
+  {
+    "candidate_id": "CDS-REF-047-T03",
+    "name": "Document perspective",
+    "reference": "CDS-REF-047",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "planar transform"
+  },
+  {
+    "candidate_id": "CDS-REF-047-T04",
+    "name": "Symmetric hands",
+    "reference": "CDS-REF-047",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "mirrored layout"
+  },
+  {
+    "candidate_id": "CDS-REF-047-T05",
+    "name": "Opposing triangles",
+    "reference": "CDS-REF-047",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "polygon aperture"
+  },
+  {
+    "candidate_id": "CDS-REF-047-T06",
+    "name": "Monument silhouette",
+    "reference": "CDS-REF-047",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "layered foreground and large light source"
+  },
+  {
+    "candidate_id": "CDS-REF-048-T01",
+    "name": "Underwater atmosphere",
+    "reference": "CDS-REF-048",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "fog and blue absorption"
+  },
+  {
+    "candidate_id": "CDS-REF-048-T02",
+    "name": "Marine animation",
+    "reference": "CDS-REF-048",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "rigged or licensed 3D assets"
+  },
+  {
+    "candidate_id": "CDS-REF-048-T03",
+    "name": "Light rays",
+    "reference": "CDS-REF-048",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "volumetric cones or prerendered pass"
+  },
+  {
+    "candidate_id": "CDS-REF-048-T04",
+    "name": "Television mockup",
+    "reference": "CDS-REF-048",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "textured screen plane"
+  },
+  {
+    "candidate_id": "CDS-REF-048-T05",
+    "name": "3D headline",
+    "reference": "CDS-REF-048",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "extruded font mesh"
+  },
+  {
+    "candidate_id": "CDS-REF-048-T06",
+    "name": "Animation graph",
+    "reference": "CDS-REF-048",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "actual parameter curve"
+  },
+  {
+    "candidate_id": "CDS-REF-048-T07",
+    "name": "Scene comparison",
+    "reference": "CDS-REF-048",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "synchronized render previews"
+  },
+  {
+    "candidate_id": "CDS-REF-049-T01",
+    "name": "Inline button text",
+    "reference": "CDS-REF-049",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "baseline aligned UI component"
+  },
+  {
+    "candidate_id": "CDS-REF-049-T02",
+    "name": "Cursor interaction",
+    "reference": "CDS-REF-049",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "frame-timed cursor path"
+  },
+  {
+    "candidate_id": "CDS-REF-049-T03",
+    "name": "Subscription montage",
+    "reference": "CDS-REF-049",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "modular cards"
+  },
+  {
+    "candidate_id": "CDS-REF-049-T04",
+    "name": "Scale jump",
+    "reference": "CDS-REF-049",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "matched text anchor"
+  },
+  {
+    "candidate_id": "CDS-REF-049-T05",
+    "name": "Curved scattered glyphs",
+    "reference": "CDS-REF-049",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "path positions and seeded offsets"
+  },
+  {
+    "candidate_id": "CDS-REF-049-T06",
+    "name": "Media cluster",
+    "reference": "CDS-REF-049",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "shared grid expanding from center"
+  },
+  {
+    "candidate_id": "CDS-REF-049-T07",
+    "name": "Brand outro",
+    "reference": "CDS-REF-049",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "light dark transition"
+  },
+  {
+    "candidate_id": "CDS-REF-050-T01",
+    "name": "Media mosaic",
+    "reference": "CDS-REF-050",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "grid and animated camera crop"
+  },
+  {
+    "candidate_id": "CDS-REF-050-T02",
+    "name": "LED dot grid",
+    "reference": "CDS-REF-050",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "gradient sampled dots"
+  },
+  {
+    "candidate_id": "CDS-REF-050-T03",
+    "name": "Bookmark state",
+    "reference": "CDS-REF-050",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "icon interpolation"
+  },
+  {
+    "candidate_id": "CDS-REF-050-T04",
+    "name": "Reminder menu",
+    "reference": "CDS-REF-050",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "spring layout"
+  },
+  {
+    "candidate_id": "CDS-REF-050-T05",
+    "name": "Notification",
+    "reference": "CDS-REF-050",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "rounded banner and timed entry"
+  },
+  {
+    "candidate_id": "CDS-REF-050-T06",
+    "name": "Social feed",
+    "reference": "CDS-REF-050",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "modular post scroll"
+  },
+  {
+    "candidate_id": "CDS-REF-050-T07",
+    "name": "Golden memory",
+    "reference": "CDS-REF-050",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "warm grade and bloom"
+  },
+  {
+    "candidate_id": "CDS-REF-050-T08",
+    "name": "Handwritten annotation",
+    "reference": "CDS-REF-050",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "SVG stroke reveal"
+  },
+  {
+    "candidate_id": "CDS-REF-050-T09",
+    "name": "Spotlight",
+    "reference": "CDS-REF-050",
+    "status": "candidate_not_implemented",
+    "evidence": "sampled frames; reconstruction proposed",
+    "implementation": "radial mask and vignette"
+  }
+]

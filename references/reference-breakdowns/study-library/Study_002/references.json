@@ -1,0 +1,92 @@
+[
+  {
+    "id": 11,
+    "file": "SnapInsta.to_AQM0GY4Dlgc6RXKXog2VD8FrF5RxihtSPqVPb9Kgs-H0WuEX8EUV7n5mtUhY4w1yiQ7uiwzmRoTKu9rh2EAtYgrOITeevtj1ldsQjcY.mp4",
+    "duration": 104.2,
+    "fps": 30.0,
+    "width": 1276,
+    "height": 718,
+    "sample_interval": 4.341666666666667
+  },
+  {
+    "id": 12,
+    "file": "SnapInsta.to_AQMsKhAUZ5bE5isceF3HLHa3uyxsP1w62_Vov61MZUnF0SK8XnuFXsLvVRvQQxaL-bcW20F1DnkZOfjT-czdeR5qmUknm8VEI2yDV-A.mp4",
+    "duration": 34.208,
+    "fps": 24.0,
+    "width": 720,
+    "height": 1280,
+    "sample_interval": 1.4253472222222223
+  },
+  {
+    "id": 13,
+    "file": "SnapInsta.to_AQMwJXbnnIG4YkwC3yTIQcZELNhFxcJmLY8__he7a4pLe0a5yWl3EnJqZGT_94GPsyLeQzNk9r5uEOAxKCQhbjPMjeJHRtj5K-k0NVY.mp4",
+    "duration": 13.267,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "sample_interval": 0.5527777777777778
+  },
+  {
+    "id": 14,
+    "file": "SnapInsta.to_AQMy4PMX_I_aqatq3FZtAgg6SfTRmDgtSILLk5qH8tqrtPt-hYv6UsCdqP81jMthI19ELb3P11Ouq0jLMjq88_MdsWsuOZxABf6Xv9A.mp4",
+    "duration": 11.1,
+    "fps": 30.0,
+    "width": 1276,
+    "height": 720,
+    "sample_interval": 0.5
+  },
+  {
+    "id": 15,
+    "file": "SnapInsta.to_AQN0FZ0-GFJT4g-F-EJKTDFapC3jcM1ly-c5V_e-ddb3BlBHvLoluxnzIJJ_xCzUVa3kEhaT_ZkVfFKIYwjDnjo_ILwwzO4UoKwV2eY.mp4",
+    "duration": 17.767,
+    "fps": 30.0,
+    "width": 1276,
+    "height": 718,
+    "sample_interval": 0.7402777777777777
+  },
+  {
+    "id": 16,
+    "file": "SnapInsta.to_AQN4xVLzDfVbtqHKSO-gl79HJ-D0cIWI_9_R8WDZBMl1EhLhHAavkGi45oUeWqR5eAF52xULlDWg9PNgMYAyz2rvT6e3k7YKxWpIlTg.mp4",
+    "duration": 54.555,
+    "fps": 29.97,
+    "width": 716,
+    "height": 1274,
+    "sample_interval": 2.2731064397731067
+  },
+  {
+    "id": 17,
+    "file": "SnapInsta.to_AQN5BjTKcFmidCJJh3MXPoTHudg1af88APxLoaqTeWzrUQ0lgs9tl4Mf99f_P9xHGxLEoYhV_1Yy4QXAFIeLIJgzqRDEPTF6d7zDYD4.mp4",
+    "duration": 17.7,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "sample_interval": 0.7374999999999999
+  },
+  {
+    "id": 18,
+    "file": "SnapInsta.to_AQN7FyAz0YFFfIDFBq3dB9RHpb9Gz-p7fGNTjsRFFT1DUkOo9vZ4bYW6Hlfw-HGnJs6Ul1FNElVWX2qyLctuoQEvZhXxvn6sJEomMNM.mp4",
+    "duration": 32.5,
+    "fps": 24.0,
+    "width": 960,
+    "height": 720,
+    "sample_interval": 1.3541666666666667
+  },
+  {
+    "id": 19,
+    "file": "SnapInsta.to_AQNkSXRMulAPjT8y9vLYizzNRwxF73dNSD6t1veIQsJ-htCI1QYTM-76Ic1bqTdoGodTLe_vLkOJjz2mEghjbAxH5DKMf0334mYAoD4.mp4",
+    "duration": 25.12,
+    "fps": 25.0,
+    "width": 1276,
+    "height": 718,
+    "sample_interval": 1.0466666666666666
+  },
+  {
+    "id": 20,
+    "file": "snapgram.io_zl3gdkpak8ec.mp4",
+    "duration": 35.083,
+    "fps": 24.0,
+    "width": 960,
+    "height": 720,
+    "sample_interval": 1.4618055555555556
+  }
+]
