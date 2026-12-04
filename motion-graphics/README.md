@@ -10,3 +10,5 @@
 | Visual effects | The story benefits from a composite such as an ink matte or parallax | Edge detail, depth order, color and motion continuity |
 
 Store components by family as they are built. Each reusable graphic should document inputs, timing, layout constraints and an actual preview composition.
+
+Consult the [kinetic typography reference](typography/CDS_Kinetic_Typography_165_Production_Reference.md) and [static typography design library](typography/CDS_Typography_Design_Library_200_Static_Styles.md) for K001–K165 motion techniques and S101–S300 static styles.
